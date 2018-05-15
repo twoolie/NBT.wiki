@@ -58,6 +58,8 @@ Auxiliary Documentation
 * `Unit tests <wiki/Tests>`_
 * `Documentation (information for maintainers of the NBT package)
   <wiki/Documentation>`_
+* `Releases (information for maintainers of the NBT package)
+  <wiki/Releases>`_
 
 Indices and tables
 ==================
